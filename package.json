@@ -1,0 +1,13 @@
+{
+  "name": "firebase-cost-inspector",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node inspect.js demo.ts --report demo.html"
+  },
+  "dependencies": {
+    "typescript": "5.9.3"
+  }
+}
